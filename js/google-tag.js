@@ -7,11 +7,11 @@
 (function () {
   // Preencher com os dados da conta do Google Ads:
   // ID no formato 'AW-123456789'; cada rótulo vem da ação de conversão criada na conta.
-  var GOOGLE_ADS_ID = '';
+  var GOOGLE_ADS_ID = 'AW-18592413939'; // conta RB Industrial 791-696-5245
   var LABELS = {
-    whatsapp: '',
-    telefone: '',
-    formulario: ''
+    whatsapp: 'h_LdCOGbmb4dEPPxxqFF',
+    telefone: 'dM_ZCOSbmb4dEPPxxqFF',
+    formulario: '35o8COebmb4dEPPxxqFF'
   };
 
   if (!/^AW-\d+$/.test(GOOGLE_ADS_ID)) return; // sem ID válido, não carrega nada
